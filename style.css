@@ -1,0 +1,37 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+header {
+    background: #232f3e;
+    color: white;
+    padding: 30px;
+}
+
+main {
+    background: white;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+footer {
+    background: #232f3e;
+    color: white;
+    padding: 15px;
+}
